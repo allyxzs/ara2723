@@ -1,0 +1,30 @@
+# ARA 2723 — Fauna Guide · Amphibians
+# Local-first: keep outing plans, visitor lists and media out of git
+*.local.json
+*.local.md
+outings/
+exports/
+visitor-notes/
+recordings/
+photos/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node / tooling (tests run with plain node, no install needed)
+node_modules/
+npm-debug.log*
+coverage/
+
+# Temporary files
+*.tmp
+*.log
+.cache/
